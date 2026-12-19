@@ -1,0 +1,10 @@
+# Zīdītāju pazīmes: katrā rindā viena pazīme.
+# Programma no tās izveido jautājumu: "Vai " + pazīme + "?"
+# Tukšas rindas un rindas, kas sākas ar #, tiek izlaistas.
+# Jābūt vismaz 5 pazīmēm.
+
+radījums dzemdē dzīvus mazuļus
+tam ir apmatojums (mati / spalvas)
+tam ir plaušas
+tas ir siltasiņu
+tas ražo pienu mazuļu barošanai
